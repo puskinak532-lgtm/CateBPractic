@@ -1,0 +1,847 @@
+fileFormatVersion: 2
+guid: 95040316ebdc08a41b9b8ae4c1e3e189
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2900925372762788805
+    second: Pixel-Art-Zielscheibe in Violett_0
+  - first:
+      213: -1422105551588322691
+    second: Pixel-Art-Zielscheibe in Violett_1
+  - first:
+      213: 1419538051939233404
+    second: Pixel-Art-Zielscheibe in Violett_2
+  - first:
+      213: 2347575496381464249
+    second: Pixel-Art-Zielscheibe in Violett_3
+  - first:
+      213: -5281608873139341252
+    second: Pixel-Art-Zielscheibe in Violett_4
+  - first:
+      213: 5335563216937960685
+    second: Pixel-Art-Zielscheibe in Violett_5
+  - first:
+      213: 8018936557392861086
+    second: Pixel-Art-Zielscheibe in Violett_6
+  - first:
+      213: -2613912958164402472
+    second: Pixel-Art-Zielscheibe in Violett_7
+  - first:
+      213: -5536689572229242790
+    second: Pixel-Art-Zielscheibe in Violett_8
+  - first:
+      213: 3718682137835711666
+    second: Pixel-Art-Zielscheibe in Violett_9
+  - first:
+      213: -7969894118176262489
+    second: Pixel-Art-Zielscheibe in Violett_10
+  - first:
+      213: 1782324079718947968
+    second: Pixel-Art-Zielscheibe in Violett_11
+  - first:
+      213: -8454286772724531525
+    second: Pixel-Art-Zielscheibe in Violett_12
+  - first:
+      213: 1211006702290875511
+    second: Pixel-Art-Zielscheibe in Violett_13
+  - first:
+      213: -4914549508394974708
+    second: Pixel-Art-Zielscheibe in Violett_14
+  - first:
+      213: 145756444564957107
+    second: Pixel-Art-Zielscheibe in Violett_15
+  - first:
+      213: -6015914875232252817
+    second: Pixel-Art-Zielscheibe in Violett_16
+  - first:
+      213: -3821704227604091316
+    second: Pixel-Art-Zielscheibe in Violett_17
+  - first:
+      213: -821966429616821404
+    second: Pixel-Art-Zielscheibe in Violett_18
+  - first:
+      213: -1928716600529881853
+    second: Pixel-Art-Zielscheibe in Violett_19
+  - first:
+      213: 5770965419516870046
+    second: Pixel-Art-Zielscheibe in Violett_20
+  - first:
+      213: 4979385163223382091
+    second: Pixel-Art-Zielscheibe in Violett_21
+  - first:
+      213: 9185089786026087577
+    second: Pixel-Art-Zielscheibe in Violett_22
+  - first:
+      213: -5650934354194686410
+    second: Pixel-Art-Zielscheibe in Violett_23
+  - first:
+      213: 57433087462152542
+    second: Pixel-Art-Zielscheibe in Violett_24
+  - first:
+      213: -5424288748621868612
+    second: Pixel-Art-Zielscheibe in Violett_25
+  - first:
+      213: -5598320660338060926
+    second: Pixel-Art-Zielscheibe in Violett_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 39
+        width: 1227
+        height: 1215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c6e844eb7ddb7d0800000000000000
+      internalID: -2900925372762788805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_1
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 1239
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d729774198aa34ce0800000000000000
+      internalID: -1422105551588322691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_2
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1254
+        width: 26
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7eecf2565633b310800000000000000
+      internalID: 1419538051939233404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_3
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 1234
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be7a39d973449020800000000000000
+      internalID: 2347575496381464249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_4
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 994
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c387af986b4f3b6b0800000000000000
+      internalID: -5281608873139341252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 985
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de44a3e0a7abb0a40800000000000000
+      internalID: 5335563216937960685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 855
+        width: 31
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e979bc3105cf84f60800000000000000
+      internalID: 8018936557392861086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_7
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 925
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8def1de730489bbd0800000000000000
+      internalID: -2613912958164402472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_8
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 474
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50aaaf2b2ab923b0800000000000000
+      internalID: -5536689572229242790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_9
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 392
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bca942b3b96b9330800000000000000
+      internalID: 3718682137835711666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_10
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 373
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6f0ac968f356190800000000000000
+      internalID: -7969894118176262489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_11
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 369
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08cd54eae461cb810800000000000000
+      internalID: 1782324079718947968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_12
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 357
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe787219f65caa80800000000000000
+      internalID: -8454286772724531525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_13
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 329
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7743aa6fd2c5ec010800000000000000
+      internalID: 1211006702290875511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_14
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 324
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c020c01b2430ccbb0800000000000000
+      internalID: -4914549508394974708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_15
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 297
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7a40ec6b4d50200800000000000000
+      internalID: 145756444564957107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_16
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 0
+        width: 464
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c0bce6b4d238ca0800000000000000
+      internalID: -6015914875232252817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_17
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 98
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4eac05d04496fac0800000000000000
+      internalID: -3821704227604091316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_18
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 79
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ba46123e9c794f0800000000000000
+      internalID: -821966429616821404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_19
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 63
+        width: 88
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30574097872db35e0800000000000000
+      internalID: -1928716600529881853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_20
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 7
+        width: 108
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9dbd512976961050800000000000000
+      internalID: 5770965419516870046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_21
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 53
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48b7cd8c645a1540800000000000000
+      internalID: 4979385163223382091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_22
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 34
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9945726ee7ef77f70800000000000000
+      internalID: 9185089786026087577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_23
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 14
+        width: 62
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e9c211529d391b0800000000000000
+      internalID: -5650934354194686410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_24
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 35
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e591988b61b0cc000800000000000000
+      internalID: 57433087462152542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_25
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 35
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1de3b4f1e09b4b0800000000000000
+      internalID: -5424288748621868612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel-Art-Zielscheibe in Violett_26
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 0
+        width: 69
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281d1d54505ce42b0800000000000000
+      internalID: -5598320660338060926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pixel-Art-Zielscheibe in Violett_0: -2900925372762788805
+      Pixel-Art-Zielscheibe in Violett_1: -1422105551588322691
+      Pixel-Art-Zielscheibe in Violett_10: -7969894118176262489
+      Pixel-Art-Zielscheibe in Violett_11: 1782324079718947968
+      Pixel-Art-Zielscheibe in Violett_12: -8454286772724531525
+      Pixel-Art-Zielscheibe in Violett_13: 1211006702290875511
+      Pixel-Art-Zielscheibe in Violett_14: -4914549508394974708
+      Pixel-Art-Zielscheibe in Violett_15: 145756444564957107
+      Pixel-Art-Zielscheibe in Violett_16: -6015914875232252817
+      Pixel-Art-Zielscheibe in Violett_17: -3821704227604091316
+      Pixel-Art-Zielscheibe in Violett_18: -821966429616821404
+      Pixel-Art-Zielscheibe in Violett_19: -1928716600529881853
+      Pixel-Art-Zielscheibe in Violett_2: 1419538051939233404
+      Pixel-Art-Zielscheibe in Violett_20: 5770965419516870046
+      Pixel-Art-Zielscheibe in Violett_21: 4979385163223382091
+      Pixel-Art-Zielscheibe in Violett_22: 9185089786026087577
+      Pixel-Art-Zielscheibe in Violett_23: -5650934354194686410
+      Pixel-Art-Zielscheibe in Violett_24: 57433087462152542
+      Pixel-Art-Zielscheibe in Violett_25: -5424288748621868612
+      Pixel-Art-Zielscheibe in Violett_26: -5598320660338060926
+      Pixel-Art-Zielscheibe in Violett_3: 2347575496381464249
+      Pixel-Art-Zielscheibe in Violett_4: -5281608873139341252
+      Pixel-Art-Zielscheibe in Violett_5: 5335563216937960685
+      Pixel-Art-Zielscheibe in Violett_6: 8018936557392861086
+      Pixel-Art-Zielscheibe in Violett_7: -2613912958164402472
+      Pixel-Art-Zielscheibe in Violett_8: -5536689572229242790
+      Pixel-Art-Zielscheibe in Violett_9: 3718682137835711666
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
